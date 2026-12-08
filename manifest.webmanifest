@@ -1,10 +1,10 @@
 {
-  "name": "UTB Business Hub",
-  "short_name": "UTB Hub",
+  "name": "WPS Business Hub",
+  "short_name": "WPS Hub",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f2f5f9",
   "theme_color": "#142c49",
-  "description": "Team business development CRM with local device storage"
+  "description": "Personal CRM for Warisan Perkasa Security"
 }
